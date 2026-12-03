@@ -16,7 +16,7 @@ Verify one path:
 
 ```console
 $ ls -l ~/.claude/skills/data-logic-separation
-... data-logic-separation -> /path/to/agentic-skills/data-logic-separation
+... data-logic-separation -> /path/to/data-logic-separation/data-logic-separation
 ```
 
 Install a project-local copy:

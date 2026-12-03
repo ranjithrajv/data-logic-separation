@@ -4,7 +4,7 @@ description: Use when restructuring code, extracting modules, renaming, moving l
 license: CC-BY-SA-4.0
 compatibility: Portable Agent Skill; no scripts, network access, credentials, or tool permissions required.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Behavior-Parity Refactoring

@@ -1,4 +1,4 @@
-# Data–Logic Separation — Handout
+# Data–Logic Separation Skill — Handout
 
 **Code defines how things work. Data defines what things are.**
 

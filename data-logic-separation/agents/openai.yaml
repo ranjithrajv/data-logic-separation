@@ -1,5 +1,5 @@
 interface:
-  display_name: "Data–Logic Separation"
+  display_name: "Data–Logic Separation Skill"
   short_description: "Separate data, rules, and configuration from application logic."
   default_prompt: "Review this code for hardcoded data, business rules, or configuration and propose a behavior-preserving refactor."
 policy:

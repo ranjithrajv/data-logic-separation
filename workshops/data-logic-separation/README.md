@@ -1,4 +1,4 @@
-# Data–Logic Separation Workshop Kit
+# Data–Logic Separation Skill Workshop Kit
 
 A facilitator-ready kit for teaching engineers how to separate data, rules, workflows, and
 configuration from application logic without over-abstracting.

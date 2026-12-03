@@ -1,6 +1,6 @@
-# Data–Logic Separation
+# Data–Logic Separation Skill
 
-**Core skill** in the `agentic-skills` portfolio.
+**Core skill** in this repository. Companion skills live alongside it but are independent.
 
 A harness-agnostic Agent Skill for separating data, business rules, workflows, and
 configuration from application logic without over-abstracting.
@@ -177,7 +177,7 @@ harness grants broad filesystem or shell access.
 
 ## Version
 
-`1.3.1`. See the repository `CHANGELOG.md`.
+`1.3.2`. See the repository `CHANGELOG.md`.
 
 ## License
 

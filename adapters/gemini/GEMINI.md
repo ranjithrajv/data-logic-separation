@@ -1,4 +1,4 @@
-# Agentic Skills
+# Data–Logic Separation Skill and Companions
 
 When a task matches one of these areas, read and follow the corresponding skill. Load its
 references or examples only when the task needs the deeper material.

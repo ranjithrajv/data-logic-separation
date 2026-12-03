@@ -1,10 +1,10 @@
-# Agentic Skills
+# Data–Logic Separation Skill
 
-A portfolio of reusable Agent Skills with one flagship core skill and three companion
-skills.
+The core Agent Skill for separating data, rules, workflows, and configuration from logic,
+with companion skills for behavior parity, configuration boundaries, and migration safety.
 
-Each skill is a self-contained folder with a `SKILL.md` and optional supporting references,
-examples, and evals.
+This repository is named after its core skill. Each skill is a self-contained folder with a
+`SKILL.md` and optional supporting references, examples, and evals.
 
 ## Core skill
 

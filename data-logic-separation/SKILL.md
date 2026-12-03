@@ -4,10 +4,10 @@ description: Use when code hardcodes data, business rules, mappings, workflows, 
 license: CC-BY-SA-4.0
 compatibility: Portable Agent Skill; no scripts, network access, credentials, or tool permissions required.
 metadata:
-  version: "1.3.1"
+  version: "1.3.2"
 ---
 
-# Data–Logic Separation
+# Data–Logic Separation Skill
 
 **Code defines how things work. Data defines what things are.**
 

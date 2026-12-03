@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.2 — 2026-12-03
+
+- Renamed the repository to `data-logic-separation` and the display title to
+  **Data–Logic Separation Skill** to match the core skill.
+- Updated the README title, core-skill branding, install demo path, Gemini adapter title,
+  and contributor notices.
+- Kept the companion skills independent and documented as secondary to the core.
+
 ## 1.3.1 — 2026-12-03
 
 - Clarified `data-logic-separation` as the core skill and the other three as independent

@@ -1,20 +1,45 @@
 # Agentic Skills
 
-Reusable skills for coding agents. Each skill is a self-contained folder with a
-`SKILL.md` and optional supporting references, examples, and evals.
+A portfolio of reusable Agent Skills with one flagship core skill and three companion
+skills.
 
-## Skills
+Each skill is a self-contained folder with a `SKILL.md` and optional supporting references,
+examples, and evals.
+
+## Core skill
+
+[`data-logic-separation`](data-logic-separation/README.md) is the core work and the broadest
+entry point. It covers detection, representation decisions, refactoring, and review for
+data, rules, workflows, templates, schemas, and configuration embedded in logic.
 
 | Skill | Use it for |
 | --- | --- |
 | [`data-logic-separation/`](data-logic-separation/README.md) | Finding data, rules, workflows, templates, schemas, and configuration embedded in logic; choosing the lowest sufficient representation; refactoring safely; includes Go, Rust, Java, and C# language packs |
-| [`behavior-parity-refactoring/`](behavior-parity-refactoring/README.md) | Changing structure while proving observable behavior stays identical |
-| [`config-boundary/`](config-boundary/README.md) | Deciding what belongs in code, config, a database, or a secret manager |
-| [`migration-safety/`](migration-safety/README.md) | Changing schemas, data, APIs, events, or workflows with compatibility and rollback |
 
-The core examples use TypeScript/JavaScript and Python; the `data-logic-separation` skill
-also includes Go, Rust, Java, and C# language packs. The principles are language-neutral;
-adapt the types, schemas, and validators to the target stack.
+## Companion skills
+
+Companions are independent skills, not add-ons the core requires. They go deeper on one
+part of the problem or apply to a different stage. Install only the ones you need.
+
+| Skill | Relationship | Use it for |
+| --- | --- | --- |
+| [`behavior-parity-refactoring/`](behavior-parity-refactoring/README.md) | Enabling practice for the core's refactor step | Changing structure while proving observable behavior stays identical |
+| [`config-boundary/`](config-boundary/README.md) | Specialization of the core's configuration rung | Deciding what belongs in code, config, a database, or a secret manager |
+| [`migration-safety/`](migration-safety/README.md) | Adjacent stateful-change discipline | Changing schemas, data, APIs, events, or workflows with compatibility and rollback |
+
+The core examples use TypeScript/JavaScript and Python; the core also includes Go, Rust,
+Java, and C# language packs. The principles are language-neutral; adapt the types, schemas,
+and validators to the target stack.
+
+## Bundle and enablement
+
+- [`bundles/review-refactor/`](bundles/review-refactor/README.md) chains detection,
+  parity, and review across the skills.
+- [`workshops/data-logic-separation/`](workshops/data-logic-separation/README.md) teaches
+  the core skill.
+- [`adapters/`](adapters/README.md) distributes the skills to Cursor, Copilot, Gemini CLI,
+  and other rule-based harnesses.
+- Language packs live inside the core skill under `references/language-packs/`.
 
 ## Install
 
@@ -22,13 +47,13 @@ All skills follow the open [Agent Skills specification](https://agentskills.io/s
 Use the install matrix in each skill README for Claude Code, Claude.ai/API, OpenCode,
 Codex, Cursor, and rule-based harnesses.
 
-Install one skill globally:
+Start with the core:
 
 ```sh
 bash scripts/install.sh data-logic-separation all
 ```
 
-Install a specific harness:
+Add companions as needed:
 
 ```sh
 bash scripts/install.sh behavior-parity-refactoring claude
@@ -36,7 +61,7 @@ bash scripts/install.sh config-boundary opencode
 bash scripts/install.sh migration-safety codex
 ```
 
-Install every skill globally:
+Install everything globally:
 
 ```sh
 for skill in data-logic-separation behavior-parity-refactoring config-boundary migration-safety; do
@@ -62,6 +87,8 @@ walkthrough, see [docs/install-demo.md](docs/install-demo.md).
 
 - One skill per top-level directory. The directory name is the skill name. `adapters/`,
   `bundles/`, `docs/`, `scripts/`, and `workshops/` are repository support, not skills.
+- The repository has one documented core skill; companions must remain independently
+  installable and must not be required by the core.
 - `SKILL.md` is required and starts with YAML frontmatter:
 
   ```yaml

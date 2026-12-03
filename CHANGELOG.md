@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.1 — 2026-12-03
+
+- Clarified `data-logic-separation` as the core skill and the other three as independent
+  companion skills in the root README, skill READMEs, and quick start.
+- Clarified that companions are not required by the core and must remain independently
+  installable.
+
 ## 1.3.0 — 2026-12-03
 
 - Added with-skill vs. without-skill output eval evidence.

@@ -1,5 +1,8 @@
 # Migration Safety
 
+**Companion skill** to `data-logic-separation`: an adjacent discipline for stateful changes,
+not a requirement of the core skill. It is independent and can be installed alone.
+
 A harness-agnostic Agent Skill for changing schemas, data, APIs, events, and stateful
 workflows without breaking old code or in-flight work.
 

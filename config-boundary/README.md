@@ -1,5 +1,8 @@
 # Config Boundary
 
+**Companion skill** to `data-logic-separation`: a specialization of the core skill's
+configuration rung. It is independent and can be installed alone.
+
 A harness-agnostic Agent Skill for deciding what belongs in code, config, a database, or a
 secret manager — and for designing configuration that fails safely.
 

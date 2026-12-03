@@ -1,5 +1,8 @@
 # Behavior-Parity Refactoring
 
+**Companion skill** to `data-logic-separation`, and an enabling practice for its refactor
+step. It is independent and can be installed alone.
+
 A harness-agnostic Agent Skill for changing code structure without changing observable
 behavior.
 

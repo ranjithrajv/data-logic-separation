@@ -1,5 +1,8 @@
 # Quick Start
 
+Start with the core skill, `data-logic-separation`. Add a companion skill only when the task
+needs deeper parity, configuration, or migration guidance.
+
 ## Install
 
 ```sh
@@ -76,9 +79,8 @@ Good output often recommends a named constant and rejects a database.
 
 ## What to read next
 
-- [Data–logic separation skill](data-logic-separation/SKILL.md)
-- [Behavior-parity refactoring skill](behavior-parity-refactoring/SKILL.md)
-- [Config boundary skill](config-boundary/SKILL.md)
-- [Review + refactor bundle](bundles/review-refactor/README.md)
-- [Quality gate](docs/quality-gate.md)
-- [Install demo](docs/install-demo.md)
+- **Core:** [Data–logic separation skill](data-logic-separation/SKILL.md)
+- **Companions:** [Behavior-parity refactoring](behavior-parity-refactoring/SKILL.md),
+  [Config boundary](config-boundary/SKILL.md), [Migration safety](migration-safety/SKILL.md)
+- **Bundle:** [Review + refactor](bundles/review-refactor/README.md)
+- **Quality:** [Quality gate](docs/quality-gate.md), [install demo](docs/install-demo.md)

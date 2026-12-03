@@ -4,7 +4,7 @@ description: Use when code hardcodes data, business rules, mappings, workflows, 
 license: CC-BY-SA-4.0
 compatibility: Portable Agent Skill; no scripts, network access, credentials, or tool permissions required.
 metadata:
-  version: "1.3.2"
+  version: "0.1.0"
 ---
 
 # Data–Logic Separation Skill

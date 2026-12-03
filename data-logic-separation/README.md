@@ -177,7 +177,7 @@ harness grants broad filesystem or shell access.
 
 ## Version
 
-`1.3.2`. See the repository `CHANGELOG.md`.
+`0.1.0`. See the repository `CHANGELOG.md`.
 
 ## License
 

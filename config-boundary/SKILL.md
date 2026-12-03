@@ -4,7 +4,7 @@ description: Use when deciding whether a value, endpoint, timeout, threshold, fl
 license: CC-BY-SA-4.0
 compatibility: Portable Agent Skill; no scripts, network access, credentials, or tool permissions required.
 metadata:
-  version: "1.0.2"
+  version: "0.1.0"
 ---
 
 # Config Boundary

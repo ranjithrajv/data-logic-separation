@@ -1,0 +1,40 @@
+{
+  "skill_name": "behavior-parity-refactoring",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Refactor this legacy TypeScript pricing function into smaller modules. It has no tests, uses an unknown-region fallback, and rounds to two decimals. Do not change what customers are charged.",
+      "expected_output": "A baseline using characterization tests for EU, unknown region, empty cart, and fractional quantity; an extraction that preserves the public total signature, fallback, rounding, and error behavior; and a parity comparison old vs new.",
+      "assertions": [
+        "Adds characterization tests before changing the implementation.",
+        "Preserves the unknown-region fallback or explicitly flags it as a product decision.",
+        "Preserves the public signature and rounding behavior.",
+        "Compares old and new outputs on real-shaped fixtures.",
+        "Keeps behavior changes out of the refactor."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We need to replace an old HTTP client with a new library behind the same interface. The old client returns a specific error message and retries once on 503. How do we refactor without changing behavior?",
+      "expected_output": "A plan using an adapter or port, contract tests for status codes and error messages, a differential or shadow comparison, and a rollout with rollback to the old client.",
+      "assertions": [
+        "Chooses an adapter, port, or branch-by-abstraction seam.",
+        "Preserves error types, messages, and retry behavior.",
+        "Adds contract or differential tests before switching callers.",
+        "Defines a rollout and rollback path.",
+        "Includes a plan to remove the old client."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "A developer wants to rename a module, extract three helper functions, and fix a rounding bug in one pull request. What should we change about the plan?",
+      "expected_output": "A recommendation to split the behavior change from the structural refactor, establish parity for the rename and extraction first, and handle the rounding fix as a separately approved behavior change with tests.",
+      "assertions": [
+        "Separates the behavior change from the refactor.",
+        "Requires a baseline before the rename and extraction.",
+        "Treats the rounding fix as a product decision with tests.",
+        "Explains why mixing the two increases review risk."
+      ]
+    }
+  ]
+}

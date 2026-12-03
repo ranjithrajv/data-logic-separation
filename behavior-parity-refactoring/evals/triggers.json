@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Refactor this legacy function without changing its behavior; it has no tests.",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to replace this implementation behind the same interface. How do I prove parity?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you extract these three modules safely? Customers depend on the current rounding.",
+    "should_trigger": true
+  },
+  {
+    "query": "We need to migrate from one HTTP client to another without changing error messages or retries.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I write a characterization test for this untested legacy code?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we run the old and new implementations side by side and compare outputs?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Fibonacci function in Python.",
+    "should_trigger": false
+  },
+  {
+    "query": "Change the discount from 10% to 15% and update the tests.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix this null pointer bug in the payment service.",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up ESLint for this project.",
+    "should_trigger": false
+  },
+  {
+    "query": "Rename this variable to make it clearer.",
+    "should_trigger": false
+  },
+  {
+    "query": "Why is my Docker build failing?",
+    "should_trigger": false
+  }
+]

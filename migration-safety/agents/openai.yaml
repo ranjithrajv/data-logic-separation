@@ -1,0 +1,6 @@
+interface:
+  display_name: "Migration Safety"
+  short_description: "Change schemas, data, APIs, and events without breaking old code."
+  default_prompt: "Plan this migration safely with expand/contract phases, backfill, compatibility, and rollback."
+policy:
+  allow_implicit_invocation: true

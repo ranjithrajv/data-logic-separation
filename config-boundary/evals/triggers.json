@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Should this timeout live in code, an environment variable, or the database?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our API key is in a JSON config file. How should we fix it?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do we structure defaults and environment overrides without duplicating every key?",
+    "should_trigger": true
+  },
+  {
+    "query": "Where should feature flags live, and how do we stop them becoming permanent?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our loader feeds all of process.env into the app. Is that safe?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should tenant quotas be an environment variable or a database table?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Fibonacci function in Python.",
+    "should_trigger": false
+  },
+  {
+    "query": "Add a database index to speed up this query.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix this CSS grid layout.",
+    "should_trigger": false
+  },
+  {
+    "query": "Why is my Docker build failing?",
+    "should_trigger": false
+  },
+  {
+    "query": "Rename this variable for clarity.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how React useEffect cleanup works.",
+    "should_trigger": false
+  }
+]

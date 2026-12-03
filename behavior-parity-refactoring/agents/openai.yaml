@@ -1,0 +1,6 @@
+interface:
+  display_name: "Behavior-Parity Refactoring"
+  short_description: "Change code structure without changing observable behavior."
+  default_prompt: "Refactor this code safely and prove behavior parity with characterization or differential tests."
+policy:
+  allow_implicit_invocation: true

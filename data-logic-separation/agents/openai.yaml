@@ -1,0 +1,6 @@
+interface:
+  display_name: "Data–Logic Separation"
+  short_description: "Separate data, rules, and configuration from application logic."
+  default_prompt: "Review this code for hardcoded data, business rules, or configuration and propose a behavior-preserving refactor."
+policy:
+  allow_implicit_invocation: true

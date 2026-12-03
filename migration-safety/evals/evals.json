@@ -1,0 +1,41 @@
+{
+  "skill_name": "migration-safety",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We need to rename a column on a live orders table with millions of rows. How do we do it without breaking the old service during a rolling deploy?",
+      "expected_output": "An expand/contract plan: add a new nullable column, dual write, batched checkpointed backfill, switch reads after validation, keep the old column readable, then drop it in a separate contract deploy. Includes rollback at each phase and tests for old/new code and data.",
+      "assertions": [
+        "Uses additive expand/contract phases rather than an in-place rename.",
+        "Includes a batched, idempotent, resumable backfill.",
+        "Keeps old code working during the compatibility window.",
+        "Defines rollback for each phase and a one-way contract gate.",
+        "Verifies nulls, mismatches, and consumers before contract."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We are changing an event payload consumed by three services that deploy independently. What compatibility rules should we follow?",
+      "expected_output": "Add optional fields, keep old fields during the deprecation window, version the payload if needed, make consumers tolerant of unknown fields, test old/new producer-consumer combinations, and publish a deprecation date.",
+      "assertions": [
+        "Avoids renaming or repurposing fields in place.",
+        "Keeps old fields readable during deprecation.",
+        "Tests old consumers against new producers and vice versa.",
+        "Handles in-flight messages and retries idempotently.",
+        "Publishes a removal date and cleanup plan."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Our backfill updates 40 million rows in one transaction and has no checkpoint. It failed halfway. What should we change before retrying?",
+      "expected_output": "Stop and assess partial state, then redesign the backfill into bounded batches with a stable key, idempotent writes, checkpoints, throttling, metrics, and stop conditions. Validate partial completion before resuming.",
+      "assertions": [
+        "Identifies the single transaction and missing checkpoint as unsafe.",
+        "Uses a stable-key batch strategy and checkpointing.",
+        "Requires idempotency and resumability.",
+        "Adds throttling, metrics, and stop conditions.",
+        "Assesses partial state before retrying."
+      ]
+    }
+  ]
+}

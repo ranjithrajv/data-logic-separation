@@ -1,0 +1,64 @@
+{
+  "skill_name": "data-logic-separation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review this code. Checkout and invoicing both hardcode the same tier rates, and the orders API URL is hardcoded in the client. What should be data, what should stay code, and what should we change first?",
+      "expected_output": "A prioritized review that identifies the duplicated tier rates as a single-source-of-truth problem, recommends one typed pricing table with parity tests, treats the API URL as configuration only if it varies by environment, and keeps the pricing calculation and protocol constants in code.",
+      "assertions": [
+        "Identifies the duplicated tier rates as a single-source-of-truth problem.",
+        "Recommends one typed pricing table and behavior-parity tests.",
+        "Treats the API URL as configuration only if it varies by environment, with validation.",
+        "Keeps the pricing calculation and protocol constants in code.",
+        "Prioritizes money and duplication over cosmetic extraction."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Refactor these duplicated order status mappings in Python. One module has STATUS_LABELS, another has an if/elif chain, and unknown statuses currently render as 'Unknown'. Keep public behavior stable.",
+      "expected_output": "One authoritative status definition with labels, an explicit unknown fallback, a completeness check, an adapter if the old function is public, and tests for known and unknown values.",
+      "assertions": [
+        "Creates one authoritative status definition instead of two copies.",
+        "Preserves the 'Unknown' fallback or explicitly calls it out as a product change.",
+        "Adds a completeness check or equivalent for enum/table coverage.",
+        "Keeps a public adapter if the old function signature is public.",
+        "Adds tests for known and unknown statuses."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Should this 3-second timeout be a constant, an environment variable, or a database setting? It is used once in a retry helper and operations has never changed it.",
+      "expected_output": "A recommendation to keep it as a named constant for the current facts, with a clear promotion trigger to validated config if it becomes deployment-specific or operations-owned, and a rejection of a database or config service for a single static value.",
+      "assertions": [
+        "Recommends the lowest sufficient representation for the current facts.",
+        "Explains the trigger for promotion to configuration.",
+        "Rejects a database or config service for a single static value.",
+        "Mentions validation and ownership before externalizing."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Our order workflow has a state machine table and a separate effects map keyed by state:event. Is that a good design, and how would you validate it?",
+      "expected_output": "A design review that identifies the separate effects map as a second authority, recommends co-locating effect names with transitions or validating them against the graph, exposes one handler that transitions and applies effects inside the transaction boundary, and adds tests for unknown targets, effects, and failures.",
+      "assertions": [
+        "Identifies the separate effects map as a second authority.",
+        "Recommends co-locating effect names with transitions or validating them against the graph.",
+        "Recommends one handler that transitions and applies effects inside the transaction boundary.",
+        "Adds validation for unknown targets, effects, and handlers.",
+        "Includes tests for invalid transitions and effect failure."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Our development and production config files duplicate every key, and the loader feeds all of process.env into the app. How should we fix it without changing behavior?",
+      "expected_output": "A base-plus-overrides config design with one validated schema, documented precedence, an environment allowlist, a known-key environment filter, a safe parser, and fixture tests for every environment.",
+      "assertions": [
+        "Recommends a base config plus environment-specific overrides.",
+        "Uses one schema for the merged result and validates once.",
+        "Adds an environment allowlist and filters known environment keys.",
+        "Does not feed all of process.env into the app unchecked.",
+        "Includes fixture tests for each environment."
+      ]
+    }
+  ]
+}

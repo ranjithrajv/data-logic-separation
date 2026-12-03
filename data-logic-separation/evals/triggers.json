@@ -1,0 +1,82 @@
+[
+  {
+    "query": "This pricing table is duplicated in checkout and invoices; can you clean it up?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our role checks are a mess of if statements. Can we make them data-driven?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should this API timeout live in code or in configuration?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this PR for hardcoded business rules and duplicated status mappings.",
+    "should_trigger": true
+  },
+  {
+    "query": "We have a YAML workflow with JavaScript expressions embedded in it. Is that a good design?",
+    "should_trigger": true
+  },
+  {
+    "query": "Refactor these status labels so the API and the email template use one source of truth.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I add a new plan without editing five switch statements?",
+    "should_trigger": true
+  },
+  {
+    "query": "This discount policy is buried in nested ifs. Can you extract it into a decision table without changing behavior?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our config files duplicate every key across environments. How should we structure defaults and overrides?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is this generic importer over-engineered, or should we keep the simple version?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Fibonacci function in Python.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix this CSS grid layout so the sidebar does not overlap the content.",
+    "should_trigger": false
+  },
+  {
+    "query": "Add a database index to speed up this query.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how React useEffect cleanup works.",
+    "should_trigger": false
+  },
+  {
+    "query": "Rename this variable to make it clearer.",
+    "should_trigger": false
+  },
+  {
+    "query": "Why is my Docker build failing?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write unit tests for this sorting algorithm.",
+    "should_trigger": false
+  },
+  {
+    "query": "Refactor this function to use async/await instead of promises.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the best way to center a div?",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up ESLint and Prettier for this project.",
+    "should_trigger": false
+  }
+]

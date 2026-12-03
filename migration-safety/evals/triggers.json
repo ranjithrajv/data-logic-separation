@@ -1,0 +1,50 @@
+[
+  {
+    "query": "How do we rename a column on a live table without breaking the old service?",
+    "should_trigger": true
+  },
+  {
+    "query": "Plan an expand/contract migration for changing this API response shape.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our backfill failed halfway and has no checkpoint. How should we resume safely?",
+    "should_trigger": true
+  },
+  {
+    "query": "We are changing an event payload consumed by three services that deploy independently.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do we roll back a schema migration after a production incident?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we dual-write during this database migration, and when do we remove the old column?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Fibonacci function in Python.",
+    "should_trigger": false
+  },
+  {
+    "query": "Add a database index to speed up this query.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix this CSS grid layout.",
+    "should_trigger": false
+  },
+  {
+    "query": "Why is my Docker build failing?",
+    "should_trigger": false
+  },
+  {
+    "query": "Rename this variable for clarity.",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up ESLint for this project.",
+    "should_trigger": false
+  }
+]

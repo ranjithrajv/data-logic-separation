@@ -1,0 +1,39 @@
+{
+  "skill_name": "config-boundary",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Should this 3-second timeout be a named constant, an environment variable, or a database setting? It is used once and operations has never changed it.",
+      "expected_output": "A recommendation to keep a named constant for the current facts, with a promotion trigger to validated config if it becomes deployment-specific or operations-owned, and a rejection of a database for one static value.",
+      "assertions": [
+        "Chooses the lowest sufficient representation.",
+        "Explains the ownership and change trigger for promotion.",
+        "Rejects a database or config service for one static value.",
+        "Mentions validation before externalizing."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our API key is in a JSON config file and we log the config object on startup. What should change?",
+      "expected_output": "Move the secret to a secret manager, keep only a reference in config, redact logs, rotate the exposed key, and add a check preventing secret values from entering config or logs.",
+      "assertions": [
+        "Identifies the committed secret as a security problem.",
+        "Recommends a secret manager and a config reference.",
+        "Requires rotation because the value was exposed.",
+        "Adds log redaction and a prevention check."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We have development and production JSON files that duplicate every key, and the loader spreads all of process.env into the config. How should we fix it?",
+      "expected_output": "A base-plus-overrides design with one schema, documented precedence, an environment allowlist, a known-key environment filter, safe parsing, and fixture tests for each environment.",
+      "assertions": [
+        "Uses a base config plus environment-specific overrides.",
+        "Validates the merged result with one schema.",
+        "Adds an environment allowlist and a known-key filter.",
+        "Avoids feeding all of process.env into the app unchecked.",
+        "Includes tests for every environment."
+      ]
+    }
+  ]
+}
